@@ -27,16 +27,24 @@ export default function ProjectsSection() {
       >
 
         <ProjectCard
+          title="Recall"
+          description="A semantic search engine for lecture-note PDFs, built with a team for a course project. I led the backend and web UI: FastAPI, MiniLM embeddings, Qdrant, a Kafka indexing worker, and a React viewer that opens each result at its source. On a 120-question benchmark of my own notes, it found the answer in the top 5 for 67% of plain-language questions, versus 43% for keyword search."
+          tags={["Python", "FastAPI", "React", "Kafka", "Qdrant", "Docker"]}
+          githubLink={"https://github.com/dgonzo14/recall-ctrlfound"}
+          imageUrl={"/projects/recall.png"}
+        />
+
+        <ProjectCard
           title="Trellofy"
-          description="A full-stack Trello clone built with React, Express.js, Node.js, and MongoDB. Features drag-and-drop functionality, user authentication, and responsive design for seamless task management. Served on AWS EC2 (expired due to free-tier limits) with a MongoDB Atlas database."
-          tags={["React", "Express.js", "Node.js", "MongoDB", "AWS EC2"]}
+          description="A full-stack Kanban board app with JWT-authenticated multi-user boards and per-board access control. Drag-and-drop reordering uses a position-indexed MongoDB schema that shifts every affected card in one atomic update, so board order stays consistent when two people edit at once. It ran on AWS EC2 with MongoDB Atlas until the free tier ran out."
+          tags={["React", "Vite", "Express.js", "MongoDB", "AWS EC2"]}
           githubLink={"https://github.com/G-Gewargis/Trellofy"}
           imageUrl={"/projects/Trellofy.png"}
         />
 
         <ProjectCard
           title="MovieFinder"
-          description="A dynamic movie search application utilizing the TMDb API to fetch and display movie data. Emphasis of the project was to build with React and create a polished, detailed UI. Deployed on GitHub Pages."
+          description="A movie search app built with React on the TMDb API, with the focus on a polished, detailed UI. Deployed on GitHub Pages."
           tags={["React", "TMDb API", "Frontend Design"]}
           githubLink={"https://github.com/G-Gewargis/MovieFinder"}
           liveLink={"https://g-gewargis.github.io/MovieFinder/"}
@@ -44,15 +52,15 @@ export default function ProjectsSection() {
         />
 
         <ProjectCard
-          title="Multi Room Chat Application"
-          description="A real-time multi-room chat application built with Node.js, and Socket.io. Features user authentication, room creation, and message persistence. Deployed on AWS EC2 (expired due to free-tier limits)."
+          title="Multi-Room Chat Server"
+          description="A real-time multi-room chat server with password-protected rooms, kick and ban moderation by the room creator, and automatic ownership transfer when the creator disconnects. It also has private messages, live reactions, and XSS input sanitization. It ran on AWS EC2 under PM2 until the free tier ran out."
           tags={["Node.js", "Socket.io", "AWS EC2"]}
           githubLink={"https://github.com/G-Gewargis/Chat-App"}
           imageUrl={"/projects/Chat-App.png"}
         />
         <ProjectCard
           title="NutriScan"
-          description="Advanced Streamlit application leveraging image analysis to assess nutritional content of food. Implemented API integrations with OpenAI and Foodvisor for personalized recipe suggestions and daily caloric intake calculations."
+          description="A Streamlit app that estimates the nutrition in a photo of food. It uses the Foodvisor and OpenAI APIs to suggest recipes and calculate daily calorie intake."
           tags={["Python", "Streamlit", "OpenAI API", "Foodvisor API"]}
           githubLink="https://github.com/G-Gewargis/NutriScan"
           imageUrl={"/projects/nutriscan.jpeg"}
@@ -60,7 +68,7 @@ export default function ProjectsSection() {
 
         <ProjectCard
           title="ML Recidivism Predictor"
-          description="Designed and implemented a fair and ethical machine learning model to predict recidivation rates with 80% accuracy using Florida county jail data. Analyzed 11,000-row dataset using Pandas, Scikit-learn neural networks, and NumPy."
+          description="A machine learning model, designed with fairness in mind, that predicts recidivism with 80% accuracy from Florida county jail data. Built on an 11,000-row dataset with Pandas, NumPy, and Scikit-learn neural networks."
           tags={["Python", "Pandas", "Scikit-learn", "NumPy"]}
           imageUrl={"/projects/recidivism.png"}
         />
