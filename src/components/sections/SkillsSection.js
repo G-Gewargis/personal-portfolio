@@ -43,10 +43,17 @@ export default function SkillsSection() {
               items: ["Python", "JavaScript", "SQL", "Java", "C", "C++", "HTML/CSS"],
             },
             {
-              label: "Frameworks & Tools",
+              label: "Frameworks",
               items: [
-                "Django", "React", "Node.js", "Express.js", "Celery", "Redis",
-                "PostgreSQL", "MongoDB", "Docker", "AWS (EC2, S3)", "Git", "Pytest",
+                "Django", "FastAPI", "React", "HTMX", "Node.js", "Express.js",
+                "Celery", "Pytest", "OpenAI API",
+              ],
+            },
+            {
+              label: "Data & Infrastructure",
+              items: [
+                "PostgreSQL", "Redis", "MongoDB", "Qdrant", "Kafka", "Docker",
+                "AWS (EC2, S3)", "Git",
               ],
             },
           ]}

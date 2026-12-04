@@ -34,11 +34,10 @@ export default function ExperienceSection() {
               title: "Software Engineering Intern, Cloud Safety Team",
               date: "May 2026 – Aug 2026",
               description:
-                `• Built a Django feature for an internal hazard-tracking tool that renders weekly reports into customizable Slack Block Kit messages for executives, with payload validation, three checks before any live post, and 86 unit tests
-• Reproduced a bug in an internal deployment system that could leave two copies of an application running after a deploy, then wrote the after-action report proposing a fix and a way to detect it automatically
-• Owned triage of 13 infrastructure hazards across more than 10 OCI service teams, chasing each one down to a named owner and evidence that the fix actually worked
-• Prototyped a pipeline that scraped and de-identified 1M+ public Oracle Forums posts for an internal harm-review tool, classifying them by harm type and severity to find problems customers never filed tickets about
-• Added the harm-review tool's first accessibility support, testing keyboard and screen-reader flows in a CLI browser`
+                `• Built a Django feature that turns an internal hazard tracker's weekly reports into Slack Block Kit messages for executives, with payload validation, three checks before any live post, and 86 unit tests
+• Reproduced a deployment-system bug that could leave two copies of an application running after a deploy, and wrote the after-action report that proposed a fix and automatic detection
+• Owned triage of 13 infrastructure hazards across 10+ OCI service teams, and got each hazard a named owner and evidence that its fix worked
+• Prototyped a pipeline that scraped, de-identified, and classified 1M+ public Oracle Forums posts by harm type and severity, to find problems that customers never filed support tickets about`
             }
           ]}
           links={["https://www.oracle.com/cloud/"]}
@@ -53,16 +52,17 @@ export default function ExperienceSection() {
               title: "Software Engineer",
               date: "Jul 2025 – Present",
               description:
-                `• Lead engineer on JukeHouse.FM, a Django/PostgreSQL publishing platform that automates registering a songwriter's catalog with collection societies instead of filing with each one by hand
-• Registered JukeHouse as a publisher with ASCAP, BMI, and The MLC, then built its CWR 2.1/3.0 generator and validator that packages each work into the format those societies require
-• Designed its deployment architecture: Docker on Railway with PostgreSQL, Redis, and Celery for asynchronous royalty jobs, and S3-backed media storage`
+                `• Lead development of JukeHouse.FM, a Django and PostgreSQL publishing platform that registers songwriters' catalogs with collection societies automatically, used by 29 people across 23 teams
+• Registered JukeHouse as a publisher with ASCAP, BMI, and The MLC, built the generator and validator for their CWR 2.1 and 3.0 registration files, and used them to register 115 works for 7 customer teams
+• Built LLM extraction that reads contract start dates, end dates, and territories to set up deals on Habitat's royalty platform for 140+ client teams and 6,000+ users
+• Build payee payouts on the Trolley payments API and an OCR pilot that reads revenue from PDF royalty statements`
             },
             {
               title: "Software Development Intern",
               date: "May 2025 – Aug 2025",
               description:
-                `• Developed full-stack interfaces (Django, PostgreSQL, HTMX, JavaScript) for album/artist management, revenue tracking, and financial reporting for 120+ client teams across 486K+ track records
-• Implemented royalty pipelines that normalize territories, stores, and currencies from raw CSV files, then apply deal terms, splits, and tax to produce artist earnings across 5,000+ statements to date`
+                `• Built full-stack Django, PostgreSQL, and HTMX pages for album and artist management, revenue tracking, and financial reporting across 290K+ tracks
+• Developed royalty pipelines that normalize territories, stores, and currencies in raw CSV sales reports, then apply deal terms, splits, and tax to produce 5,000+ artist earnings statements to date`
             }
           ]}
           links={["https://www.habitat.financial/", "https://jukehouse.fm"]}
